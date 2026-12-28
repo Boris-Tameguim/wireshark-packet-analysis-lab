@@ -4,7 +4,7 @@
 
 Hands-on network traffic analysis and SOC investigation lab covering packet inspection, protocol behavior, connectivity troubleshooting, encryption and controlled port scan detection.
 
-**Status:** Completed — December 2026
+**Status:** Completed - December 2026
 
 ## Environment and tools
 
