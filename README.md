@@ -105,7 +105,7 @@ Generated controlled TCP scan traffic within the lab and analyzed SYN requests, 
 
 ## Evidence
 
-The [screenshots directory](screenshots/) contains 34 captures documenting the lab. Selected images are embedded above to keep the write-up focused.
+The [screenshots directory](screenshots/) contains 20 selected screenshots documenting the lab, all embedded above.
 
 ---
 
